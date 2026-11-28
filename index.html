@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="予定帳">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>はるひ 予定帳</title>
+<link rel="stylesheet" href="css/style.css?v=10">
+<link rel="stylesheet" href="css/calendar.css?v=10">
+</head>
+<body>
+<header class="top">
+  <div class="brand" style="flex:1">はるひ 予定帳<small>見本</small></div>
+  <button id="bell" class="bell" aria-label="お知らせ">🔔<span id="bellN" hidden></span></button>
+  <label class="viewer">見ている人
+    <select id="viewer"></select>
+  </label>
+</header>
+
+<div id="alarmBar" class="alarm-bar" hidden></div>
+
+<main id="view"></main>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="sched" class="on"><span>📅</span>予定</button>
+  <button data-tab="import"><span>📷</span>取り込み</button>
+  <button data-tab="docs"><span>🧾</span>書類</button>
+  <button data-tab="share"><span>👥</span>共有</button>
+</nav>
+
+<dialog id="modal"><div id="modalBody"></div></dialog>
+<div id="toast" class="toast" hidden></div>
+<div id="pdfStage" aria-hidden="true"></div>
+
+<script src="js/parse.js?v=10"></script>
+<script src="js/app.js?v=10"></script>
+</body>
+</html>
